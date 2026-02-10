@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color Palette: Medical Minimalist */
+  --color-slate-blue-50: #f8f9fb;
+  --color-slate-blue-100: #eef1f7;
+  --color-slate-blue-200: #dde3ef;
+  --color-slate-blue-300: #bcc7df;
+  --color-slate-blue-400: #97a6cc;
+  --color-slate-blue-500: #7b8bb8;
+  --color-slate-blue-600: #637099;
+  --color-slate-blue-700: #4f5a7d;
+  --color-slate-blue-800: #434d68;
+  --color-slate-blue-900: #3a4258;
+
+  --color-sage-green-50: #f6f8f6;
+  --color-sage-green-100: #e9f0e9;
+  --color-sage-green-200: #d4e1d4;
+  --color-sage-green-300: #aec9af;
+  --color-sage-green-400: #83ac85;
+  --color-sage-green-500: #609163;
+  --color-sage-green-600: #4a744d;
+  --color-sage-green-700: #3c5d3f;
+  --color-sage-green-800: #334c35;
+  --color-sage-green-900: #2c3f2d;
+
+  --color-paper: #fdfcfb;
+  --color-paper-dark: #f7f6f5;
+
+  /* Spacing */
+  --spacing-section: 6rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  background-color: var(--color-paper);
+  color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Georgia', 'Cambria', 'Times New Roman', serif;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: 3.5rem;
+  line-height: 1.1;
+  margin: 0;
+}
+
+h2 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin: 0;
+}
+
+h3 {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Skeleton Loading Animation */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 0%,
+    #f8f8f8 50%,
+    #f0f0f0 100%
+  );
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite linear;
+}
+
+/* Pulse Animation */
+@keyframes pulse-dot {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
